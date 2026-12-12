@@ -1,68 +1,42 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-
-    <!-- Title displayed in the browser tab -->
-    <title>Bootstrap Container Example</title>
-
-    <!-- Bootstrap 5 CSS CDN -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Containers and Rows</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
-
 <body>
+    <main class="container py-4">
+        <h1 class="mb-4">Bootstrap Containers</h1>
 
-    <!-- container : Fixed-width responsive container -->
-    <div class="container border">
-        Container
-    </div>
+        <section class="mb-4">
+            <h2 class="h4">Responsive Container</h2>
+            <div class="container border bg-light p-3">.container</div>
+        </section>
 
-    <br>
+        <section class="mb-4">
+            <h2 class="h4">Fluid Container</h2>
+            <div class="container-fluid border bg-light p-3">.container-fluid</div>
+        </section>
 
-    <!-- container-fluid : Full-width container (100% width) -->
-    <div class="container-fluid border">
-        Container Fluid
-    </div>
-    <dIv class="row">
-        <span class="bg-warning m-3 p-3">Row with Warning Background</span>
-    </dIv>
+        <section class="mb-4">
+            <h2 class="h4">Breakpoint Containers</h2>
+            <div class="container-sm border p-3 mb-2">.container-sm</div>
+            <div class="container-md border p-3 mb-2">.container-md</div>
+            <div class="container-lg border p-3 mb-2">.container-lg</div>
+            <div class="container-xl border p-3 mb-2">.container-xl</div>
+            <div class="container-xxl border p-3">.container-xxl</div>
+        </section>
 
-    <br>
-
-    <!-- container-sm : 100% width until Small (sm) breakpoint -->
-    <div class="container-sm border">
-        Container Small
-    </div>
-
-    <br>
-
-    <!-- container-md : 100% width until Medium (md) breakpoint -->
-    <div class="container-md border">
-        Container Medium
-    </div>
-
-    <br>
-
-    <!-- container-lg : 100% width until Large (lg) breakpoint -->
-    <div class="container-lg border">
-        Container Large
-    </div>
-
-    <br>
-
-    <!-- container-xl : 100% width until Extra Large (xl) breakpoint -->
-    <div class="container-xl border">
-        Container Extra Large
-    </div>
-
-    <br>
-
-    <!-- container-xxl : 100% width until Extra Extra Large (xxl) breakpoint -->
-    <div class="container-xxl border">
-        Container Extra Extra Large
-    </div>
-
+        <section>
+            <h2 class="h4">Rows and Columns</h2>
+            <div class="row g-3">
+                <div class="col-12 col-md-4"><div class="bg-warning p-3">Column 1</div></div>
+                <div class="col-12 col-md-4"><div class="bg-info p-3">Column 2</div></div>
+                <div class="col-12 col-md-4"><div class="bg-success text-white p-3">Column 3</div></div>
+            </div>
+        </section>
+    </main>
 </body>
-
 </html>
